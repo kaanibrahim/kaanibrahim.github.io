@@ -3,41 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="styles.css">
 <title>Kaan Ibrahim</title>
+<meta name="description" content="Games, Turkish vocabulary tools and coding projects by Kaan Ibrahim.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 3'%3E%3Cpath fill='%23fff' d='M0 0h3v3H0z'/%3E%3Cpath d='M0 0h1v3H0zM2 0h1v1H2zM1 1h1v1H1zM2 2h1v1H2z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
- 
-  <header><h1><a id="header-link" href="https://kaanibrahim.com/">Kaan Ibrahim</a></h1></header>
 
-  <h2>Contact</h2>
-  <p><a href="mailto:kaan@kaanibrahim.com">Email</a></p>
-   
-  <h2>About this website</h2>
-  <p>Domain registered using <a href="https://www.namecheap.com/". target="_blank">Namecheap.com</a>.</p>
-  <p>Website built using HTML and CSS in <a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a>.</p>
-  <p>Free hosting provided by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a> (HTTPS enforced as well).</p>
- 
-  <h2>Songlingo</h2>
-  <p><a href="https://www.songlingo.com">Early Access</a></p>
+<main>
+  <header class="tile big name">
+    <h1>Kaan Ibrahim</h1>
+    <p>Games, Turkish vocabulary tools and coding projects. Pick a square and have a go.</p>
+    <p><a class="email" href="mailto:kaan@kaanibrahim.com">kaan@kaanibrahim.com</a></p>
+  </header>
 
-  <h2>Useful software</h2>
-  <p><a href="https://kaanibrahim.com/turkishvocab/" target="_blank">Turkish Vocab</a></p>
-  <p><a href="https://kaanibrahim.com/turklingo/" target="_blank">Turklingo</a></p>
-  <p><a href="https://kaanibrahim.com/youtubetomp3/" target="_blank">YouTube to mp3</a></p>
+  <a class="tile big hive" href="https://kaanibrahim.com/wordhive/">
+    <svg id="hive" viewBox="0 0 600 440" aria-hidden="true"></svg>
+    <h2>Word Hive</h2>
+    <p>Nine letters, 90 seconds. A new hive every day.</p>
+  </a>
 
- <h2>Games</h2>
-  <p><a href="https://kaanibrahim.com/wordhive/" target="_blank">Word Hive</a></p>
-  <p><a href="https://kaanibrahim.com/mathsgame/" target="_blank">Maths Game</a></p>
-  <p><a href="https://kaanibrahim.com/blackinatorgame/" target="_blank">Blackinator Game</a></p>
-  <p><a href="https://kaanibrahim.com/cookieclicker/" target="_blank">Cookie Clicker</a></p>
- 
-  <h2>Coding projects</h2>
-  
-  <p><a href="https://kaanibrahim.com/piano/" target="_blank">Piano</a></p>
-  <p><a href="https://kaanibrahim.com/isingmodel/" target="_blank">Ising Model</a></p>
- 
-  <!-- <footer>&copy; Copyright Kaan Ibrahim</footer> -->
- 
+  <a class="tile wide song" href="https://www.songlingo.com">
+    <svg viewBox="0 0 600 220" aria-hidden="true">
+      <path fill="#6d2a63" d="M-500 120C-300 190 -140 180 0 150C120 90 200 200 320 140S520 90 600 130S900 170 1100 110V500H-500z"/>
+      <path fill="#ff9ebb" d="M190 30h220a34 34 0 0 1 34 34v72a34 34 0 0 1-34 34H290l-52 40 6-40h-54a34 34 0 0 1-34-34V64a34 34 0 0 1 34-34z"/>
+      <path fill="#ffc4d5" d="M190 30h220a34 34 0 0 1 34 34v6a34 34 0 0 0-34-30H190a34 34 0 0 0-34 30v-6a34 34 0 0 1 34-34z"/>
+      <g fill="#3d1238"><path d="M268 58l82-14v18l-82 14z"/><path d="M268 60h9v72h-9zM341 46h9v72h-9z"/><ellipse cx="260" cy="133" rx="18" ry="13" transform="rotate(-18 260 133)"/><ellipse cx="333" cy="119" rx="18" ry="13" transform="rotate(-18 333 119)"/></g>
+    </svg>
+    <h2>Songlingo</h2>
+    <p>Early access</p>
+  </a>
+
+  <a class="tile maths" href="https://kaanibrahim.com/mathsgame/">
+    <svg viewBox="0 0 300 230" aria-hidden="true">
+      <path fill="#1b4fb5" d="M212 13l700 700H584L88 217z"/>
+      <rect x="85" y="10" width="130" height="102" rx="10" fill="#eef1f6"/><rect x="85" y="118" width="130" height="102" rx="10" fill="#d5dbe6"/>
+      <rect x="95" y="20" width="110" height="82" rx="4" fill="#fffdf4" stroke="#1c2230" stroke-width="4"/><rect x="95" y="128" width="110" height="82" rx="4" fill="#fffdf4" stroke="#1c2230" stroke-width="4"/>
+      <text x="150" y="73" font-size="34" font-weight="800" text-anchor="middle" fill="#1c2230">7 × 8</text>
+      <g id="keys"></g>
+    </svg>
+    <h2>Maths Game</h2>
+    <p>Twenty sums, as fast as you can.</p>
+  </a>
+
+  <a class="tile black" href="https://kaanibrahim.com/blackinatorgame/">
+    <svg viewBox="0 0 300 230" aria-hidden="true">
+      <path fill="#b01f1f" d="M247 18l700 700H753L53 212z"/>
+      <path fill="#fff" d="M53 18h194v194H53z"/>
+      <path fill="#111" d="M118 18h64v64h-64zM53 83h64v64H53zM183 83h64v64h-64zM118 148h64v64h-64z"/>
+      <path fill="none" stroke="#111" stroke-width="2" d="M117.500 18v194M182.500 18v194M53 82.500h194M53 147.500h194"/>
+      <path fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" d="M150 112l0 46 11-10 8 18 9-4-8-18h15z"/>
+    </svg>
+    <h2>Blackinator</h2>
+    <p>Turn every square black.</p>
+  </a>
+
+  <a class="tile wide piano" href="https://kaanibrahim.com/piano/">
+    <svg id="piano" viewBox="0 0 700 250" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+    <h2>Piano</h2>
+    <p>Two octaves and a bit, played with a click.</p>
+  </a>
+
+  <a class="tile wide cookie" href="https://kaanibrahim.com/cookieclicker/">
+    <svg viewBox="0 0 300 230" aria-hidden="true">
+      <ellipse cx="164" cy="128" rx="104" ry="100" fill="#7fb9cd"/>
+      <circle cx="150" cy="114" r="102" fill="#5f2f14"/><circle cx="150" cy="114" r="96" fill="#f0a552"/>
+      <path fill="#ffc685" d="M150 18a96 96 0 0 1 93 72c-20 60-70 96-150 101A96 96 0 0 1 150 18z"/>
+      <g fill="#71391b"><circle cx="128" cy="54" r="15"/><circle cx="190" cy="70" r="12"/><circle cx="92" cy="98" r="12"/><circle cx="148" cy="110" r="14"/><circle cx="214" cy="120" r="13"/><circle cx="106" cy="154" r="15"/><circle cx="176" cy="166" r="14"/></g>
+      <g fill="#9a5630"><circle cx="124" cy="49" r="5"/><circle cx="187" cy="66" r="4"/><circle cx="89" cy="94" r="4"/><circle cx="144" cy="105" r="5"/><circle cx="210" cy="116" r="4"/><circle cx="102" cy="149" r="5"/><circle cx="172" cy="161" r="5"/></g>
+    </svg>
+    <h2>Cookie Clicker</h2>
+    <p>Click the cookie. Repeat.</p>
+  </a>
+
+  <a class="tile wide pair vocab" href="https://kaanibrahim.com/turkishvocab/">
+    <svg viewBox="0 0 300 230" aria-hidden="true">
+      <g font-size="32" font-weight="800" text-anchor="middle" fill="#0b3b3a">
+        <g transform="rotate(-7 130 75)"><rect x="42" y="36" width="190" height="82" rx="12" fill="#0a7f7a"/><rect x="34" y="28" width="190" height="82" rx="12" fill="#fff"/><text x="129" y="80">kırmızı</text></g>
+        <g transform="rotate(5 175 160)"><rect x="88" y="126" width="190" height="82" rx="12" fill="#0a7f7a"/><rect x="80" y="118" width="190" height="82" rx="12" fill="#ffe27a"/><text x="175" y="170">red</text></g>
+      </g>
+    </svg>
+    <h2>Turkish Vocab</h2>
+    <p>Match Turkish words to English.</p>
+  </a>
+
+  <a class="tile wide pair lingo" href="https://kaanibrahim.com/turklingo/">
+    <svg viewBox="0 0 300 230" aria-hidden="true">
+      <path fill="#e07a4f" d="M254 36l700 700H746L46 196z"/>
+      <path fill="#fff" d="M150 48C120 28 80 26 46 36v160c34-10 74-8 104 12z"/><path fill="#f3e3da" d="M150 48c30-20 70-22 104-12v160c-34-10-74-8-104 12z"/>
+      <path fill="none" stroke="#c9a797" stroke-width="5" stroke-linecap="round" d="M64 112c22-4 46-3 68 5M64 134c22-4 46-3 68 5M64 156c16-3 32-3 46 1M168 74c22-8 46-9 68-5M168 96c22-8 46-9 68-5M168 118c22-8 46-9 68-5M168 140c14-5 28-7 42-6"/>
+      <text x="98" y="88" font-size="30" font-weight="800" text-anchor="middle" fill="#6b2410">sözlük</text>
+    </svg>
+    <h2>Turklingo</h2>
+    <p>Match Turkish words to their Turkish definitions.</p>
+  </a>
+</main>
+
+<footer>
+  <p>Domain from <a href="https://www.namecheap.com/">Namecheap</a>. Built with HTML, CSS and a little JavaScript in <a href="https://code.visualstudio.com/">Visual Studio Code</a>. Hosted free on <a href="https://pages.github.com/">GitHub Pages</a>.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
