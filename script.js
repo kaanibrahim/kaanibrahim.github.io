@@ -39,3 +39,18 @@ document.getElementById("keys").innerHTML = [1, 2, 3, 4, 5, 6].map((n, i) => {
   }
   document.getElementById("piano").innerHTML = white + black;
 }
+
+// SUPER CHESS: a board running away to the horizon
+{
+  let squares = '<path d="M-300-300h1300v450H-300z" fill="#ffcf4d"/><path d="M-300 150h1300v100H-300z" fill="#f6ecd6"/>';
+  const depths = [150, 162, 180, 208, 250];
+  for (let row = 0; row < 4; row++) {
+    for (let column = -16; column < 16; column++) {
+      if ((row + column) % 2) continue;
+      const [top, bottom] = [depths[row], depths[row + 1]];
+      const x = (edge, y) => (350 + edge * (y - 110) * 0.75).toFixed(1);
+      squares += `<path d="M${x(column, top)} ${top}H${x(column + 1, top)}L${x(column + 1, bottom)} ${bottom}H${x(column, bottom)}z" fill="#5a45a8"/>`;
+    }
+  }
+  document.getElementById("board").innerHTML = squares;
+}

@@ -57,15 +57,17 @@ h2 { font-size: clamp(21px, 2vw, 30px); line-height: 1.1; font-weight: 800; }
 .black { background: #d92b2b; color: #fff; }
 .piano { background: #0d5049; color: #fff; }
 .cookie { background: #add8e6; }
+.kili { background: #3f2a1d; color: #fff; }
+.chess { background: #3b2a78; color: #fff; }
 .vocab { background: #19b0a8; color: #062e2d; }
 
-/* The piano runs to the edges of its square */
-.tile #piano {
+/* These pictures run to the edges of their square */
+.tile .bleed {
   --p: clamp(16px, 1.8vw, 28px);
   width: calc(100% + 2 * var(--p));
   margin: calc(-1 * var(--p)) calc(-1 * var(--p)) 16px;
 }
-a.tile:hover #piano { transform: none; }
+a.tile:hover .bleed { transform: none; }
 
 footer { padding: 32px clamp(20px, 3.4vw, 56px); font-size: 16px; }
 footer a { color: inherit; text-underline-offset: 3px; }
