@@ -2,27 +2,35 @@
 
 // WORD HIVE: nine cells
 {
-  const rows = ["HON", "EYC", "OMB"];
+  const rows = ["HO", "NEYCO", "MB"];
   const hexagon = (x, y, r) => [0, 1, 2, 3, 4, 5]
     .map(i => (x + r * Math.sin(i * Math.PI / 3)).toFixed(1) + "," + (y - r * Math.cos(i * Math.PI / 3)).toFixed(1))
     .join(" ");
   let cells = "";
   // Empty comb behind, running off the edges
-  for (let row = -1; row < 5; row++) {
-    for (let column = -3; column < 7; column++) {
-      const x = 152 + column * 134 + (row % 2 ? 67 : 0);
+  for (let row = -3; row < 6; row++) {
+    for (let column = -4; column < 10; column++) {
+      const x = 82 + column * 134 + (row % 2 ? 0 : 67);
       cells += `<polygon points="${hexagon(x, 104 + row * 116, 70)}" fill="#f3ae22"/>`;
     }
   }
   rows.forEach((letters, row) => [...letters].forEach((letter, column) => {
-    const x = 152 + column * 134 + (row % 2 ? 67 : 0);
+    const x = 350 + (column - (letters.length - 1) / 2) * 134;
     const y = 104 + row * 116;
-    const centre = row === 1 && column === 1;
+    const centre = row === 1 && column === 2;
     cells += `<polygon points="${hexagon(x + 6, y + 9, 70)}" fill="#c47a0c"/>
       <polygon points="${hexagon(x, y, 70)}" fill="${centre ? "#3a1d05" : "#fff6d8"}"/>
       <text x="${x}" y="${y + 20}" font-size="58" font-weight="800" text-anchor="middle" fill="${centre ? "#ffd15c" : "#3a1d05"}">${letter}</text>`;
   }));
-  document.getElementById("hive").innerHTML = cells;
+  const bee = `<g transform="translate(596 78) rotate(-14)">
+    <path d="M-150 62c40 30 74-26 40-34s-30 44 62 8" fill="none" stroke="#3a1d05" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 12"/>
+    <ellipse cx="-14" cy="-34" rx="19" ry="32" transform="rotate(-24 -14 -34)" fill="#fff"/>
+    <ellipse cx="14" cy="-36" rx="19" ry="32" transform="rotate(16 14 -36)" fill="#fff6d8"/>
+    <path d="M-46 0C-40-30 30-36 46-4 38 32-34 34-46 0z" fill="#ffd84d"/>
+    <path d="M-24-20c-7 13-7 30 1 41l13 3c-8-15-8-33 0-48zM4-26c-6 16-6 34 0 50l14-3c-6-15-6-29 0-45z" fill="#3a1d05"/>
+    <path d="M36-12c10-20 22-20 26-16M28-18c2-18 12-24 18-22" fill="none" stroke="#3a1d05" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="32" cy="-4" r="4" fill="#3a1d05"/></g>`;
+  document.getElementById("hive").innerHTML = cells + bee;
 }
 
 // MATHS GAME: keypad
