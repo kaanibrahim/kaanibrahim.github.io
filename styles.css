@@ -60,6 +60,11 @@ h2 { font-size: clamp(21px, 2vw, 30px); line-height: 1.1; font-weight: 800; }
 .kili { background: #3f2a1d; color: #fff; }
 .chess { background: #3b2a78; color: #fff; }
 .vocab { background: #19b0a8; color: #062e2d; }
+.research { grid-column: 1 / -1; background: #ff8a3d; color: #2b1204; }
+.research svg { min-height: max(190px, 17.9vw); }
+.research a { display: inline-block; padding: 6px 0; color: inherit; font-weight: 600; text-underline-offset: 4px; }
+.research a:hover { text-decoration-thickness: 3px; }
+.research a:focus-visible { outline: 3px solid #17130f; outline-offset: 2px; }
 
 /* These pictures run to the edges of their square */
 .tile .bleed {
