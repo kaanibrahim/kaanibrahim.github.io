@@ -13,7 +13,7 @@ body {
 main {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-auto-rows: minmax(clamp(290px, 25vw, 400px), auto);
+  grid-auto-rows: minmax(max(290px, 25vw), auto);
 }
 
 .tile {
