@@ -1,6 +1,6 @@
 // Draws the repeated shapes in the pictures.
 
-// WORD HIVE: the letter wheel from the game, eight wedges around a centre letter
+// WORD WHEEL: the letter wheel from the game, eight wedges around a centre letter
 {
   const outer = ["F", "S", "W", "N", "O", "U", "R", "L"];
   const letter = (text, x, y, colour) =>
